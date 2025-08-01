@@ -1,0 +1,21 @@
+import turtle
+screen = turtle.Screen()
+screen.bgcolor("lightblue")
+pen = turtle.Turtle()
+pen.pensize(4)
+pen.color("darkblue")
+pen.speed(3)
+for _ in range(4):
+    pen.forward(150)
+    pen.right(90)
+pen.penup()
+pen.goto(-200, 150)
+pen.pendown()
+pen.color("orange")
+pen.begin_fill()
+for _ in range(36):
+    pen.forward(60)
+    pen.right(170)
+pen.end_fill()
+pen.hideturtle()
+turtle.done()
